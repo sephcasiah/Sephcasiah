@@ -1,5 +1,4 @@
-## Hi there 👋
-![GitHub Stats](https://ghstats.dev/api/card?username=sephcasiah)&theme=tokyonight
+[![GitHub Stats](https://ghstats.dev/api/card?username=Sephcasiah&theme=tokyonight&custom_title=Stats)](https://github.com/rowkav09/GitHub-profile-stats)
 <!--
 **sephcasiah/Sephcasiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
