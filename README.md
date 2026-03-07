@@ -13,4 +13,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![Subreddit stats](https://reddit.com/widget?subreddit=projectphoenix)
+<!--"![Subreddit stats](https://reddit.com/widget?subreddit=projectphoenix)
+-->
