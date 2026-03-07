@@ -1,5 +1,4 @@
-![Static Badge](https://img.shields.io/badge/Reddit-Sephcasiah-2?style=plastic&logo=Reddit&logoColor=Orange&label=Reddit&link=Http%3A%2F%2Freddit.com%2Fu%2Fsephcasiah)
-
+![Static Badge](https://img.shields.io/badge/Reddit-Sephcasiah-2?style=for-the-badge&logo=Reddit&logoColor=Orange&label=Reddit&link=reddit.com%2Fu%2Fsephcasiah)
 [![GitHub Stats](https://ghstats.dev/api/card?username=Sephcasiah&theme=tokyonight&custom_title=Stats)](https://github.com/rowkav09/GitHub-profile-stats)
 <!--
 **sephcasiah/Sephcasiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
